@@ -7,7 +7,7 @@ i know lua. (and Roblox Lua a bit)
 - youtube-chat-vm is a script that lets youtube chat use commands to use a virtualbox VM
 - jimhasaburger-domain is my website at https://jimhasaburger.com
 - blocksc-web is the website for blocksc
-- mintblocks gui is the gui of mintblocks which is kind of abandoned, but its scratch but lua. but also didnt get to the point where it works
+- webgames is a tuff web games site i made
 ## cool snake animation:
 <img src="https://raw.githubusercontent.com/jimhasaburger/jimhasaburger/output/snake.svg" alt="Snake animation" />
 
